@@ -24,7 +24,7 @@ function Projects() {
           </div>
         </Reveal>
 
-        <div className="mt-12 grid gap-5 md:grid-cols-2 lg:mt-16">
+        <div className="mt-12 grid auto-rows-fr gap-5 md:grid-cols-2 lg:mt-16">
           {projects.map((project, index) => (
             <ProjectCard
               key={project.name}

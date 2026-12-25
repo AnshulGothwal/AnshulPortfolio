@@ -20,7 +20,6 @@ function ProjectCard({ project, index }) {
     demoUrl,
     sourceUrl,
     sourcePlaceholder,
-    featured,
   } = project
 
   return (
@@ -30,11 +29,7 @@ function ProjectCard({ project, index }) {
       viewport={{ once: true, amount: 0.1 }}
       transition={{ duration: 0.5, delay: index * 0.08 }}
       whileHover={shouldReduceMotion ? undefined : { y: -5 }}
-      className={`group overflow-hidden rounded-3xl border bg-[#101117] transition-colors ${
-        featured
-          ? 'border-amber-200/20 hover:border-amber-200/35 md:col-span-2'
-          : 'border-white/[0.08] hover:border-white/[0.14]'
-      }`}
+      className="group flex h-full flex-col overflow-hidden rounded-3xl border border-white/[0.08] bg-[#101117] transition-colors hover:border-white/[0.14]"
     >
       <div
         className={`relative isolate flex h-48 items-center justify-center overflow-hidden border-b bg-gradient-to-br sm:h-56 ${visual}`}
@@ -73,7 +68,7 @@ function ProjectCard({ project, index }) {
         </span>
       </div>
 
-      <div className="p-5 sm:p-7">
+      <div className="flex flex-1 flex-col p-5 sm:p-7">
         <div className="flex items-start justify-between gap-4">
           <div>
             <h3 className="text-xl font-semibold tracking-tight text-white">
@@ -132,7 +127,7 @@ function ProjectCard({ project, index }) {
           </div>
         )}
 
-        <div className="mt-6 flex flex-wrap gap-3 border-t border-white/[0.07] pt-5">
+        <div className="mt-auto flex flex-wrap gap-3 border-t border-white/[0.07] pt-5">
           {demoUrl && (
             <a
               href={demoUrl}

@@ -22,7 +22,7 @@ Install dependencies once with `npm install`, then run `npm run dev` and open th
 
 ## Personalize the content
 
-Personal content is stored in `src/data/portfolio.js`. The Country Explorer repository link is an explicit placeholder; replace it with the correct GitHub URL when known. No project screenshots or resume PDF were present. Add the resume as `public/resume.pdf`, then update the resume link in `src/sections/Hero.jsx`; the current button downloads `public/resume-placeholder.txt` with setup instructions.
+Personal content is stored in `src/data/portfolio.js`. Project screenshots are stored in `public/images/`, and the Hero section's resume button downloads `public/resume.pdf`.
 
 ## Main dependencies
 

@@ -1,5 +1,6 @@
 import {
   Braces,
+  CalendarDays,
   Database,
   Film,
   Globe2,
@@ -136,6 +137,37 @@ export const projects = [
   },
   {
     number: '02',
+    name: 'BhajanClub',
+    category: 'FULL-STACK BOOKING PLATFORM',
+    image: '/images/bhajanclub.png',
+    description:
+      'A devotional platform for booking bhajan events, venues, and food.',
+    icon: CalendarDays,
+    accent: 'text-fuchsia-300',
+    visual:
+      'from-fuchsia-300/15 via-violet-400/5 to-transparent border-fuchsia-200/10',
+    tags: [
+      'React.js',
+      'Vite',
+      'Tailwind CSS',
+      'Node.js',
+      'Express.js',
+      'MongoDB',
+      'Mongoose',
+      'JWT',
+      'Axios',
+    ],
+    features: [
+      'Bhajan event and venue reservations',
+      'Food booking with attendee capacity checks',
+      'JWT authentication and MongoDB booking records',
+      '500-attendee booking limit',
+    ],
+    deployments: ['Frontend: Vercel', 'Backend: Render'],
+    demoUrl: 'https://bhajan-clubbing-silk.vercel.app/',
+  },
+  {
+    number: '03',
     name: 'Country Explorer',
     category: 'REACT APPLICATION',
     image: '/images/countryexplorer.png',
@@ -158,7 +190,7 @@ export const projects = [
     demoUrl:'https://country-explorer-zeta-five.vercel.app/',
   },
   {
-    number: '03',
+    number: '04',
     name: 'URL Shortener',
     category: 'BACKEND PRACTICE',
     image: '/images/urlshortner.png',
@@ -180,7 +212,7 @@ export const projects = [
   },
   
   {
-    number: '04',
+    number: '05',
     name: 'Movie App',
     category: 'JAVASCRIPT LEARNING PROJECT',
     image: '/images/movie.png',
@@ -197,7 +229,7 @@ export const projects = [
       'Sorting',
       'Carousel interface',
     ],
-    demoUrl:'https://movie-app-pi-roan.vercel.app/'
+    demoUrl:'https://movie-app-pi-roan.vercel.app/',
   },
 ]
 
